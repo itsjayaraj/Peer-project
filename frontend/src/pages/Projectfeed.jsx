@@ -11,7 +11,7 @@ const ProjectFeed = () => {
   useEffect(() => {
     const fetchProjects = async () => {
       try {
-        const res = await axios.get("http://localhost:5000/api/projects");
+        const res = await axios.get("https://peer-project-backend-kana.onrender.com/api/projects");
 
         const sortedProjects = res.data.sort(
           (a, b) => new Date(b.createdAt) - new Date(a.createdAt)

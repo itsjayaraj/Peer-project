@@ -12,7 +12,7 @@ const ProjectDetails = () => {
   useEffect(() => {
     const fetchProject = async () => {
       const res = await axios.get(
-        `http://localhost:5000/api/projects/${id}`
+       `https://peer-project-backend-kana.onrender.com/api/projects/${id}`
       );
       setProject(res.data);
     };
@@ -24,7 +24,7 @@ const ProjectDetails = () => {
   useEffect(() => {
     const fetchComments = async () => {
       const res = await axios.get(
-        `http://localhost:5000/api/comments/${id}`
+       `https://peer-project-backend-kana.onrender.com/api/comments/${id}`
       );
       setComments(res.data);
     };
@@ -36,7 +36,7 @@ const ProjectDetails = () => {
   const handleComment = async () => {
     if (!text) return;
 
-    await axios.post("http://localhost:5000/api/comments", {
+    await axios.post("https://peer-project-backend-kana.onrender.com/api/comments", {
       projectId: id,
       text,
     });
@@ -44,7 +44,7 @@ const ProjectDetails = () => {
     setText("");
 
     const res = await axios.get(
-      `http://localhost:5000/api/comments/${id}`
+      `https://peer-project-backend-kana.onrender.com/api/comments/${id}`
     );
     setComments(res.data);
   };

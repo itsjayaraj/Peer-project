@@ -29,7 +29,7 @@ const CreateProject = () => {
     try {
       setLoading(true);
 
-      await axios.post("http://localhost:5000/api/projects", {
+      await axios.post("https://peer-project-backend-kana.onrender.com/api/projects", {
         ...formData,
         tags: formData.tags.split(",").map((tag) => tag.trim()),
       });
