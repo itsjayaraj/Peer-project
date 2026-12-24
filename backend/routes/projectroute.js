@@ -5,7 +5,7 @@ const {
   getProjects,
   getProjectById,
   createProject,
-} = require("../controllers/projectController");
+} = require("../controllers/projectController.js");
 
 router.post("/", createProject);
 router.get("/", getProjects);
