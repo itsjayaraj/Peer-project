@@ -7,17 +7,7 @@ const connectDB = async () => {
   } catch (error) {
     console.log("MongoDB Connection Failed:", error.message);
     process.exit(1);
-    
   }
 };
-
-module.exports = connectDB;
-
-
-const mongoose = require("mongoose");
-
-   
-
-
 
 module.exports = connectDB;
